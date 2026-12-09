@@ -5,6 +5,7 @@ language: zh-CN
 businessId: diffraction-grating
 keywords: 时域有限差分(FDTD),衍射光学,光栅
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Diffraction_grating_Structure.png
+updateDate: 2025-07-11 16:43:21
 ---
 
 # 前言

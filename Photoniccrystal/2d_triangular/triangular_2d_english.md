@@ -5,6 +5,7 @@ language: en-US
 businessId: bandstructure-of-2d-triangular-lattice
 keywords: Bandstructure,Square lattice,Photonic Crystal(PC),Finite Difference Time Domain(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/triangular-2D-online_20240108155253A003.jpg
+updateDate: 2024-01-08 15:56:53
 ---
 
 # Preface

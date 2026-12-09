@@ -5,6 +5,7 @@ language: en-US
 businessId: photonic-crystal-optical-switch-using-line-defects
 keywords: Finite Difference Time Domain(FDTD),Photonic Crystal(PC),Optical Switch,Self Collimation(SC),Parameter analyses
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PC_defect_structure_20231214144749A235.jpg
+updateDate: 2023-12-14 14:49:09
 ---
 
 # Preface

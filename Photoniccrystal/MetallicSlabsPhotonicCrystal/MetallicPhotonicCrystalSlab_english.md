@@ -5,6 +5,7 @@ language: en-US
 businessId: 2d-periodic-metallic-photonic-crystal-slabs
 keywords: Finite Difference Time Domain(FDTD),Photonic Crystal(PC),Thermal radiation
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Metallic_Photonic_Crystal_Slab_structure_20240117163328A046.jpg
+updateDate: 2024-01-17 16:37:14
 ---
 
 # Preface
@@ -27,11 +28,11 @@ In this case, the permittivity of tungsten metal will affect the performance of 
 
 Through the T data stored in the `Frequency-Domain Field and Power(FDFP)` monitors at the top and bottom of the structure, the reflectivity, transmissivity and absorptivity (i.e. emissivity) of the device can be plotted. The distribution of emissivity with wavelength when the photonic crystal lattice constant $a$ is $2\mu m$ and $3.23 \mu m$, respectively, is shown in the figure below.
 
-![Metallic_Photonic_Crystal_Slab_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Emission.png)
+![Metallic_Photonic_Crystal_Slab_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Emission_release_3_6_0.png)
 
 The thermal radiation spectra can be obtained by multiplying the emissivity by the blackbody radiativity. They are shown in the figure below together with the blackbody radiation spectrum, consistent with **Figure5(b)** in the reference. Detailed information about the thermal radiation calculation in this case can be found in the `thermal_emission_power` analysis group in the attached project. See the appendix for relevant information about thermal radiation.
 
-![Metallic_Photonic_Crystal_Slab_Thermal_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Thermal_Emission.png)
+![Metallic_Photonic_Crystal_Slab_Thermal_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Thermal_Emission_release_3_6_0.png)
 
 # Appendixes
 

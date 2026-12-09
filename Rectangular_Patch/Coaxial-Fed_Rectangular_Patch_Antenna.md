@@ -5,6 +5,7 @@ language: zh-CN
 businessId: Coaxial-Fed-Rectangular-Patch-Antenna
 keywords: 时域有限差分(FDTD),射频,天线
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_structure.png
+updateDate: 2024-07-25 13:09:38
 ---
 
 # 前言
@@ -29,22 +30,22 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/reso
 ## 反射
 打开 *rectangular_patch.mpps* 文件并运行仿真后，*rectangular_patch.msf* 脚本将用于生成贴片天线的性能和辐射性能。从同轴波导中的port 1（S11）看到的反射（回波损耗=10log10|S11|）如下图。从中可以看到仿真出的贴片天线的谐振频率为 $9.97 GHz$ ，与理论谐振频率 $10 GHz$ 相差 $0.3 \%$。
 
-![loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_loss_vbeta3.5.2.png)
+![loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_loss_release_3_6_0.png)
 
-*rectangular_patch.msf* 脚本还可以得到天线的输入阻抗，如下图。可以看到天线的输入阻抗在谐振频率下达到 $40 \Omega$。
+*rectangular_patch.msf* 脚本还可以得到天线的输入阻抗，如下图。可以看到天线的输入阻抗在谐振频率下达到 $41\ \Omega$。
 
-![impedance](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_impedance_vbeta3.5.2.png)
+![impedance](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_impedance_release_3_6_0.png)
 
 ## 方向性
 方向性分析组用于计算共振频率下的远场。*rectangular_patch.msf* 脚本会运行分析组并生成天线在E平面（XZ平面）和H平面（YZ平面）上的方向性分布图，并将其于理论[^1]对比，如下图。在E平面上，理论和仿真出的 $D_{\theta}$ 大致吻合， $D_{\phi}$ 远低于 $-80 dB$，与理论吻合。
 
-![directivity_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_E_vbeta3.5.2.png)
+![directivity_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_E_release_3_6_0.png)
 
 在 H 平面上，仿真结果和理论得到的 $D_{\phi}$ 非常接近，如下图。
 
-![directivity_H](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_H.png)
+![directivity_H](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_H_release_3_6_0.png)
 
-可以将E平面以及H平面的方向性画在极坐标的图中，如下图。E平面的不对称是由于馈电位置再ZX面的不对称导致的。
+可以将E平面以及H平面的方向性画在极坐标的图中，如下图。E平面不对称是由于馈电位置在ZX面不对称导致的。
 
 ![directivity_pattern](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_pattern_vbeta3.5.2.png)
 
@@ -56,7 +57,7 @@ Resonant Frequency: 9.97 GHz
 Input Power: 1.26 nW
 Accepted Power: 1.24 nW
 Radiated Power: 1.24 nW
-Radiation Efficiency from Input Power: 98.8 Percent
+Radiation Efficiency from Input Power: 98.7 Percent
 Radiation Efficiency from Accepted Power: 100 Percent
 Maximum Directivity: 7.88 dB
 Total Realized Gain: 7.83 dB

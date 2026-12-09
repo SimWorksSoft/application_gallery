@@ -5,6 +5,7 @@ language: zh-CN
 businessId: si-based-arrayed-waveguide-grating
 keywords: 时域有限差分(FDTD),硅纳米线阵列波导光栅(AWG),信道间隔,自由频谱宽度(FSR),插入损耗
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Si_AWG_Eout_20240304131830A017.jpg
+updateDate: 2024-03-01 13:58:21
 ---
 
 # 前言
@@ -78,11 +79,11 @@ $$\Delta(t)=\frac{dL n_g^a}{c}$$
 
 下图为三个输出波导中的`FDFP`监视器得到的透射率随波长的分布图，可以看到该器件的信道间隔为 $8.1nm$，自由频谱宽度为 $64.5nm$，与设计基本相符。
 
-![SI_AWG_T_backward](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_T_backward.png)
+![SI_AWG_T_backward](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_T_backward_new.png)
 
 画出三个输出波导中得到的损耗随波长的分布如下图，可以看出，该器件的插入损耗为 $0.954146dB$，串扰低于 $-10dB$。
 
-![SI_AWG_loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_loss.png)
+![SI_AWG_loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_loss_new.png)
 
 # 参考文献
 

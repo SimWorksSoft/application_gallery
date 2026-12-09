@@ -5,6 +5,7 @@ language: en-US
 businessId: wire-grid-polarizer
 keywords: Finite Difference Time Domain(FDTD),Metallic grating,Wire grid polarizer,Polarization extinction ratio
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Wire_grid_polarizer_structure_20240119153701A057.jpg
+updateDate: 2024-01-19 15:40:05
 ---
 
 # Preface
@@ -23,7 +24,7 @@ As the WGP features a periodic structure, the 2D FDTD simulation is simplified b
 
   The material of the grating is taken from the built-in material library `Al (Aluminium) - Palik` and is therefore subject to fitting within the wavelength range of $0.45um-0.65um$. The fitting results are shown in the figure below.
 
-  ![Al_fit](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_material_Al_fit.png)
+  ![Al_fit](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_material_Al_fit_new.png)
 
 # Simulation Results
 
@@ -33,7 +34,7 @@ The results indicate that the WGP exhibits an extremely high ( 90 % ) reflectivi
 
 After opening the attached project and executing `T_TEM` sweep in the Sweep tab, then running the file "TEM_RT_sweep.msf", the reflectivity and transmissivity curves for TE and TM polarizations are plotted.
 
-![TEM_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_TEM_RT_new.png)
+![TEM_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_TEM_RT.png)
 
 When the source is incident with TE polarization, more than 75 % of the incident light is transmitted through the system. Conversely, when the light is incident with TM polarization, there is minimal transmission, with approximately 90 % of the light being reflected. This demonstrates the polarization selectivity of that WGP for incident light.
 
@@ -41,9 +42,9 @@ When the source is incident with TE polarization, more than 75 % of the incident
 
 The figure below is obtained by the following steps: open the attached project, execute `grating_pitch_sweep` in the Sweep tab, run the file `grating_pitch_sweep.msf`, and then set the scale of the y-axis to logarithmic.
 
-![sweep_PER](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_sweep_PER_new.png)
+![sweep_PER](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_sweep_PER.png)
 
-The extracted plots show the correlation between the PER and the grating pitch of the WGP at three different wavelengths of $450nm$, $550nm$, and $650nm$ respectively. These results are consistent with **Figure 2** [^1] given in the reference. At a wavelength of $450nm$, the WGP with a grating pitch of $100nm$ achieves a PER up to $40000$.
+The extracted plots show the correlation between the PER and the grating pitch of the WGP at three different wavelengths of $450nm$, $550nm$, and $650nm$ respectively. These results are consistent with **Figure 2** [^1] given in the reference. At a wavelength of $450nm$, the WGP with a grating pitch of $100nm$ achieves a PER more than $40000$.
 
 # Appendixes
 

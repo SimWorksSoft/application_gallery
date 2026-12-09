@@ -5,6 +5,7 @@ language: en-US
 businessId: tamm-plasmon-polaritons-generated-by-bragg-grating
 keywords: Finite Difference Time Domain(FDTD),Bragg grating,Tamm plasmon polaritons
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/TPP_on_FDTD_T_with_defect_E_20240301135853A016.jpg
+updateDate: 2024-03-01 14:01:42
 ---
 
 # Preface

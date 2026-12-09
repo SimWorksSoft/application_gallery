@@ -5,6 +5,7 @@ language: zh-CN
 businessId: focusing-with-slit
 keywords: 时域有限差分(FDTD),表面等离激元(Plasmonics)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Focusing_with_slit_cover.jpg
+updateDate: 2025-08-28 09:35:45
 ---
 
 # 前言

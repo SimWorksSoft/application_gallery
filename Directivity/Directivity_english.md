@@ -1,144 +1,133 @@
 ---
 title: Far Field Analysis - Directivity
-description: As defined by IEEE, “Directivity” is the ratio of the radiated power in the specified direction to the average radiated power in all directions. Directivity, obtained from further analysis of the far field, is one of the important parameters describing the far field radiation characteristics. You can use the Directivity analysis group to compute directivity.
+description: Directivity is defined as the ratio of the radiation intensity in a specified direction to the average radiation intensity. It is obtained through further analysis of far-field data and is one of the important parameters describing far-field radiation characteristics. In the FDTD solver of the SimWorks optical finite-difference solution, the Directivity analysis group can be used to further analyze and calculate the far field.
 language: en-US
 businessId: far-field-analysis-directivity
 keywords: Finite Difference Time Domain(FDTD),Far field,Directivity
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/farfield_directivity_graph_20240117161513A044.jpg
+updateDate: 2024-01-17 16:22:02
 ---
 
 # Preface
 
-As defined by IEEE, **Directivity** (formerly known as directive gain) is the ratio of the radiated power in the specified direction $\boldsymbol{U}$ to the average radiated power in all directions $\bar U$[^1]. Directivity, obtained from further analysis of the far field, is one of the important parameters describing the far field radiation characteristics. You can use the `Directivity` analysis group to compute directivity.
+**Directivity** (formerly called directive gain) is defined as the ratio of the radiation intensity $U$ in a specified direction to the average radiation intensity $\bar U$[^1]. It is obtained through further analysis of far-field data and is one of the important parameters describing far-field radiation characteristics. This software provides the `Directivity` analysis group, which can further analyze and calculate the far-field results computed by the `FDTD` solver.
 
 This document includes:
 
-- Solving parameters such as radiated power $P_{rad}$ and directivity $D$;
-- Workflow of Directivity analysis group
-- Example: Radiated power of `dipole` source $P_{rad}$, directivity $D$, maximum directivity $D_{max}$ and other parameters.
+- Definitions and calculations of parameters such as radiated power $P_{rad}$ and directivity $D$;
+- Workflow of the Directivity analysis group;
+- Example: parameters such as radiated power $P_{rad}$, directivity $D$, and maximum directivity $D_{max}$ of a `dipole` source.
 
 ![farfield_directivity_graph](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_graph.png)
 
-# Directivity analysis group
+# Workflow of the Directivity Analysis Group
 
-## Analysis group calculation process
+## Full-Space Calculation Workflow
 
-Program the Directivity analysis group based on the definition of directivity.
-
-Generally, the directivity calculation process is:
+According to the definition of directivity, the `Directivity` analysis group calculates directivity according to the following workflow:
 
 ```mermaid
-flowchart TB
-     A[Project the frequency domain field into the far field radiation field Ecar] --> B[Convert Ecar into Esph] --> C[Calculate the radiation intensity Usph]
-    C --> D[Calculate the directivity Dsph]
-    C --> E[Calculate the total power Prad]-->F[Calculate the average radiation intensity Usph_avg] -->D
-
+graph TD;
+    A[Project the frequency domain field into the far field radiation field Ecar] --> B[Convert Ecar into Esph];
+    B --> C[Calculate the radiation intensity Usph];
+    C --> D[Calculate the directivity Dsph];
+    C --> E[Calculate the total power Prad]
+    E --> F[Calculate the average radiation intensity Usph_avg];
+    F --> D;
 ```
 
-## Eliminating source power
+When calculating $P_{rad}$, it is assumed that all power is captured by the monitor box and that the captured power comes from the radiating antenna element itself rather than from sources outside the box. However, in practical applications, the antenna needs to be excited by an external source (referred to as the antenna feed), which must pass through the monitor box. The power carried by the antenna feed can significantly affect the calculation result. To correct for this effect, the software allows the user to specify a window around the antenna feed to subtract the power carried by the feed line. When setting the window, the size should be chosen carefully so that it captures only the input power and does not include the antenna's radiated power. In most cases, the position and size of the source window should match the source itself (for more details, refer to [Coaxial-Fed Rectangular Patch Antenna](https://www.simworks.net/case-detail/Coaxial-Fed-Rectangular-Patch-Antenna)). If the antenna feed itself contributes to the total radiation, the influence of the window size on directivity and radiated power should also be tested.
 
-For a grounded scatterer, its directivity calculation process is basically the same as that of an ungrounded scatterer. The difference is that the contribution of the ground plane is no longer calculated. At the same time, the near field of the non-ground plane is mirrored and projected to the Z axis (at this time, the value range of the $\theta$ is [0,90], while the default value range of $\theta$ is [0,180]). The sum of the two contributions is the complete radiation field directivity. The calculation process is:
+## Grounded Calculation Workflow
+
+For grounded scatterers, in most cases the antenna can be considered as mounted on top of a metallic ground plane. When the ground plane is sufficiently large and the operating frequency is sufficiently low, it can be modeled as an infinite perfect electric conductor (PEC). The presence of a PEC ground plane significantly changes the radiation characteristics of the antenna system. For example, energy radiated from the antenna toward the ground plane undergoes reflection and returns, while the antenna induces currents on the ground plane, which further produce radiation.
+
+The `Directivity` analysis group uses image theory to handle the infinite PEC ground plane. That is, the electromagnetic field produced by the real antenna above the ground plane can be equivalently regarded as being generated by two sources: the real antenna and its virtual image antenna. After superposition above the ground plane, the field distribution formed by these two sources is exactly the same as the original field distribution; below the ground plane, since the field inside the PEC is zero, the field distribution given by the image antenna is zero. This method is implemented by projecting a set of monitors above the ground plane into the negative half-space (-z), which is equivalent to placing a set of monitors below the ground plane and projecting them into the positive half-space (+z). Therefore, even though the induced currents on the infinite PEC ground plane contribute to radiation outside the monitor box, a finite-sized monitor box can be used to capture all radiated fields.
+
+Therefore, for grounded scatterers, the calculation workflow of directivity is basically the same as in the ungrounded case, and the main difference lies in the treatment of the ground plane. Since the field below the infinite PEC ground plane (z<0) is zero, there is no need to place monitors in that region during simulation. To obtain the complete full-space directivity, it is necessary to use the image principle to project the near-field data captured by monitors on the non-ground plane into the z<0 region (where the range of $\theta$ is $[0, 90^\circ]$), thereby completing the far-field distribution in the lower half-space. The sum of the far-field contribution from the upper half-space and the mirrored far-field contribution from the lower half-space gives the complete radiation field directivity. The calculation workflow is as follows:
 
 ```mermaid
-flowchart TB
-
-    A[Project the near field into far field Ecar] --> B[Superimpose far-field projection of non-ground plane monitors and their mirrored far-field projection] --> C[Calculate far-field radiation Esph] --> D[Calculate the radiation intensity Usph];
-
-    G[Calculate net transmissivity T] -->|Obtain source power| H[Calculate radiated power Prad]-.->E
-    D-->E[Calculate the directivity Dsph]
-    D-->|integration| F[Calculate average radiation intensity Usph0]-->E
+graph TD;
+    A[Project the near field into far field Ecar] --Superimpose far-field projection of non-ground plane monitors and their mirrored far-field projection--> B[Calculate far-field radiation Esph];
+    B --> C[Calculate the radiation intensity Usph];
+    G[Calculate net transmissivity T] -.Obtain source power.-> H[Calculate radiated power Prad];
+    C --> D[Calculate the directivity Dsph];
+    C --integration--> F[Calculate average radiation intensity Usph0];
+    F --> D;
+    H -.-> D;
 ```
 
-## More parameter definitions and details
+## Other Parameter Definitions and Details
 
-### Directivity components
+### Directivity Components
 
-Similar to far-field data, in the spherical coordinate system, the directivity $\boldsymbol{D}(r, \theta, \phi)$ does not have a radial component $D_r$. Therefore, only $D_\theta$ and $D_\phi$ are shown in our software, which are usually effective.
+Similar to far-field data, in spherical coordinates the directivity $\boldsymbol{D}(r, \theta, \phi)$ also has no radial component $D_r$; therefore, the software only displays $D_\theta$ and $D_\phi$. For cases where $D_r$ is not zero, it is usually because the far-field condition is not satisfied. In such cases, performing a direct simulation of the project will yield more accurate results.
 
-For the situation where $D_r$ is not $0$, usually the far field conditions are not met. At this time, the project can often be directly simulated, which leads to more accurate results.
+### Symmetry and Symmetric Boundaries
 
-### Symmetry and symmetric boundaries
+When the simulation project has good symmetry, symmetric boundaries can be used to improve simulation efficiency. However, because the near field of the complete symmetric space cannot be obtained directly, symmetric boundaries can bring some difficulties to post-processing.
 
-When the simulation project has good symmetry, we support symmetric boundaries, which will greatly improve simulation efficiency.
-However, this will bring difficulties in post-processing, that is, the near field of a completely symmetric space cannot be directly obtained.
+For mirroring near-field data, the usual approach is to mirror the complete near-field result according to the symmetry relationship; in addition, since far-field calculation results have good symmetry, the mirror relationship can also be applied to the near-field-to-far-field projection process. These two approaches are essentially equivalent in effect and have similar computational efficiency, and both have been implemented in the software's Directivity analysis group.
 
-The near-field data is generally mirrored according to the symmetry relationship to calculate the complete near-field result. In particular, the results of the far-field calculation are well symmetrically, so the projection from near-field to far field can also be mirrored. Essentially, the effects of these two methods are the same, and the computational efficiency is also close.
+### Radiation Patterns and Polar Plots
 
-Fortunately, the above process has been fully achieved by the Directivity analysis group.
+Directivity data are directly derived from the far field, so they can be intuitively presented using radiation patterns. Radiation patterns are the most common way to display far-field distributions, but understanding three-dimensional radiation patterns is often difficult. When users are only interested in a particular plane, polar plots can be used for display and analysis; if only a few specific angles are of interest, it is necessary to understand the relationship between radiation patterns and polar plots. Relevant details can be found in the examples later in this document.
 
-### Radiation patterns and polar plot
+# Test Case: Radiation Directivity of Full-Space/Grounded Dipoles
 
-Far-field radiation patterns are the most commonly used presentation method for far-field visualization. Since directivity arises from the far field, it is naturally shown as radiation patterns.
-
-However, it is difficult to understand radiation patterns (three-dimensional images). A certain plane (or several specific angles) that the user is interested in should be plotted in a polar coordinate system for display and analysis. Therefore, it is necessary to understand the conversion between the radiation pattern and the polar coordinate system.
-
-The general geometric relationship is shown in the figure below.
-
-For relevant details, see the case below.
-
-# Test case: Radiation directivity of a full-space/grounded dipole
-
-For the test case of dipole radiation directivity, two cases of full space and grounding are calculated respectively. The project is:
+This test case calculates the radiation directivity of a dipole in full space and in the grounded case, as shown in the following figure:
 
 ![farfield_directivity_project_dipole](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_project_dipole.png)
 
-The results are:
+The calculation results are as follows:
 
-![farfield_directivity_result_dipole](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_result_dipole.png)
+![farfield_directivity_result_dipole](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_result_dipole_release_3_6_0.png)
 
-For a fixed plane,
+For a fixed plane, the following result can be obtained:
 
-![farfield_directivity_result_chart](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_result_chart.png)
+![farfield_directivity_result_chart](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/farfield_directivity_result_chart_release_3_6_0.png)
 
-# Appendixes
+# Appendix
 
-## Directivity
+## Relevant Parameters and Calculation Methods
 
-### Radiation intensity
+1. **Radiation intensity $U$**
 
-Prad's calculations assume that all power is captured by the monitor box, and that the captured power comes from the radiating antenna itself, rather than from an external source outside the box. In practice, however, the antenna needs to be excited using an external source (called an antenna feed), which must pass through the box. The power carried by the antenna feed will significantly affect the calculated Prad. To correct for this, the user is allowed to specify a window around the antenna feed to counteract the power carried by that feed. The size of this window must be carefully chosen to capture only the input power and not the radiated power of the antenna. In most cases, the source window should match the location and size of the source (see the rectangular probe antenna example for more details). If the antenna feed itself contributes to the total radiation, the effect of window size on directivity and radiated power should be tested.
-For $U_0$,
+    Radiation intensity $U$ is the power radiated by the antenna per unit solid angle in a specified direction $(\theta,\phi)$, expressed in watts per unit solid angle (W/unit solid angle). It is calculated as:
 
-$$U_0 = \frac{P_{rad}}{4\pi}$$
+    $$U(\theta,\phi) = \frac{1}{2\eta}[|E_\theta|^2 + |E_\phi|^2]$$
 
-$$U(\theta,\phi) = \frac{1}{2\eta}[|E_\theta|^2 + |E_\phi|^2]$$
+2. **Radiated power $P_{rad}$**
 
-### Radiated power
+    Radiated power $P_{rad}$ is the total power radiated by the antenna into space, expressed in watts (W). It is equal to the integral of radiation intensity over the entire sphere:
 
-$P_{rad}$ represents the **total radiated power (watt)**.
-For $P_{rad}$, the calculation formula is:
+    $$P_{rad} = \iint_\Omega U(\theta,\phi) d\Omega$$
 
-$$P_{rad} = \iint_\Omega U(\theta,\phi) d\Omega$$
+    where $\Omega$ denotes the full solid angle.
 
-### Average radiation intensity
+3. **Average radiation intensity $\bar U$**
 
-$$P_{rad} = \iint_\Omega U(\theta,\phi) d\Omega$$
+    Average radiation intensity $\bar U$ is the power per unit solid angle obtained when the total radiated power is uniformly distributed over the entire sphere. It is defined as:
 
-### Directivity
+    $$\bar U = \frac{P_{rad}}{4\pi}$$
 
-**Directivity** (formerly known as directive gain) is defined as the ratio of the radiated power in a specified direction to the average radiated power in all directions.
+    It corresponds to the radiation intensity of an ideal isotropic source.
 
-$$D \equiv \frac{U}{\bar U}$$
+4. **Directivity $D$**
 
-Where,
-$U$ represents **radiation intensity (W/unit solid angle)**
-$\bar U$ represents the **radiation intensity of isotropic source (W/unit solid angle)**
+    Directivity $D$ is defined as the ratio of radiation intensity $U$ to average radiation intensity $\bar U$:
 
-In our software, you can use the `Directivity` analysis group to obtain directivity directly.
+    $$D \equiv \frac{U}{\bar U}$$
 
-If $U_{max}$ is defined to represent the **maximum radiation intensity**, the maximum direction is:
+    In this software, the directivity can be obtained directly by using the `Directivity` analysis group.
 
-$$D_{max} = \frac{U_{max}}{U}$$
+    If $U_{max}$ denotes the **maximum radiation intensity**, the maximum directivity is:
 
-In addition, if **partial directivity** is defined as the partial radiation intensity in a given direction divided by the radiation intensity averaged over all directions, then the total directivity is defined as below in the spherical coordinate system since the far-field radiation field only contains $E_\theta$ and $E_\phi$($E_r\approx0$):
+    $$D_{max} = \frac{U_{max}}{\bar U}$$
 
-$$D = D_\theta + D_\phi$$
+    In addition, **partial directivity** is defined as the ratio of the radiation intensity in a given polarization to the average radiation intensity over all directions. In spherical coordinates, since the far-field radiation contains only $E_\theta$ and $E_\phi$ ($E_r \approx 0$), the total directivity can be expressed as:
 
-## Ground
-
-In many instances, it is appropriate to consider the antenna as mounted on top of a metallic ground plane. When the ground plane is sufficiently large and we are operating at low enough frequencies, it may be modeled as an infinitely large perfect electrical conductor (PEC). The presence of the PEC ground predictably alters the radiation properties of the antenna system. For instance, any energy radiating from the antenna directed towards the ground plane undergoes a reflection and reflects back, and the antenna will setup currents on the ground plane which radiate themselves.
-
-Image theory is used in the Directivity analysis group to account for the infinite PEC ground plane. The antenna over the ground plane is replaced with an equivalent system of the antenna and its virtual image, which provides the correct field distribution above the ground plane. Below the ground plane, the fields are zero. This technique is achieved in the analysis group by projecting the set of monitors above the ground plane into the negative half-space (-z), which is equivalent to having a set of monitors below the ground plane and projecting them into the positive half space (+z). This procedure allows us to use a finite-sized box to capture all the radiated fields, even though induced currents on the infinite PEC ground plane contribute to the radiation outside of the box.
+    $$D = D_\theta + D_\phi$$
 
 # References
 

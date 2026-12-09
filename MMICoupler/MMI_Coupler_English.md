@@ -5,6 +5,7 @@ language: en-US
 businessId: mmi-coupler
 keywords: Finite Difference Time Domain(FDTD),Multi-Mode Interference Coupler,Optical waveguide
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/MMI_FDTD_port_mode_source_TE0_20231218111526A244.jpg
+updateDate: 2023-12-15 09:45:42
 ---
 
 # Preface

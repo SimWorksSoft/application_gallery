@@ -5,6 +5,7 @@ language: en-US
 businessId: bandstructure-of-3d-cubic-lattice
 keywords: Bandstructure,Cubic lattice,Photonic Crystal(PC),Finite Difference Time Domain(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/3D_cubic-online_20240108155920A004.jpg
+updateDate: 2024-01-08 16:04:30
 ---
 
 # Preface

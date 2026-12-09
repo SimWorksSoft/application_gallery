@@ -5,6 +5,7 @@ language: zh-CN
 businessId: harmonic-generation-with-nonlinear-materials
 keywords: 时域有限差分(FDTD),非线性光学,二次谐波
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/nonlinear_chi2_structures_20231215095819A241.jpg
+updateDate: 2023-12-15 10:00:06
 ---
 
 # 前言
@@ -27,7 +28,7 @@ $$\chi^{(2)}E<<\chi^{(1)}$$
 
 在非线性仿真当中，光源的脉冲形状是非常重要的，本案例在`Time Domain`当中设置自定义的脉冲信号，如下图所示，同时，增大光源的振幅，以得到更理想的非线性效应。
 
-![nonlinear_chi2_plane_source_time_signal](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_plane_source_time_signal.png)
+![nonlinear_chi2_plane_source_time_signal](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_plane_source_time_signal_release_3_6_0.png)
 
 值得注意的是，仿真当中需要关闭`Continuous Wave Normalization`功能，开启该功能时，将会利用光源时间脉冲的傅里叶变换对接收到的场进行归一化处理，从而得到系统的频域响应，但该过程仅对线性效应是完全正确的。
 
@@ -37,6 +38,6 @@ $$\chi^{(2)}E<<\chi^{(1)}$$
 
 打开附件，直接运行，在时间监视器当中可以得到经过傅里叶变化的频谱（见下图）。结果表明接收的光谱不仅仅在光源 200THz 附近存在共振峰，在后续 400、600、800THz 处也产生了共振峰，表明光与非线性材料相互作用时，产生了二次谐波。
 
-![E_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_E_spectrum_log10_new.png)
+![E_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_E_spectrum_log10_release_3_6_0.png)
 
-![H_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_H_spectrum_log10_new.png)
+![H_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_H_spectrum_log10_release_3_6_0.png)

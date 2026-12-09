@@ -5,6 +5,7 @@ language: zh-CN
 businessId: whispering-gallery-modes-of-a-microdisk
 keywords: 时域有限差分(FDTD),谐振器,回音壁模式(WGMs)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/WhisperGalleryMicrodisk_Structure_2_20240122092723A058.jpg
+updateDate: 2024-01-17 16:58:15
 ---
 
 # 前言

@@ -5,6 +5,7 @@ language: zh-CN
 businessId: organic-solar-cell-with-pc-structure
 keywords: 时域有限差分(FDTD),有机太阳能电池,光子晶体(PC),光吸收,光电转换效率(PCE)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/solar_organic_structure_20240117163819A047.jpg
+updateDate: 2024-01-17 16:45:54
 ---
 
 # 前言
@@ -25,23 +26,19 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/solar_o
 
 为了在仿真中建立 P3HT:PCBM、ITO、PEDOT:PSS 和铝的材料模型，我们需要在软件中添加新的 3D 采样数据模型并导入附件中对应材料的采样数据.txt 文件。下图中显示了在 400nm 到 700nm 的太阳光谱范围内，四种材料的拟合曲线。这些材料数据摘自文献[^5][^6][^7]。
 
-![solar_organic_PSS_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_PSS_fitting.png)
+![solar_organic_material_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_material_fitting_PCBM_and_ITO.png)
 
-![solar_organic_PCBM_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_material_PCBM.png)
-
-![solar_organic_ITO_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_ITO_fitting.png)
-
-![solar_organic_Al_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_Al_fitting.png)
+![solar_organic_material_fitting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_material_fitting_PSS_and_Al.png)
 
 # 仿真结果
 
 通过光活性层顶部和底部的`FDFP`监视器中的 T 数据，可以绘制出光活性层的光吸收光谱图如下。可以看出光活性层在太阳光谱范围内尤其是 400nm-600nm 部分具有较高的吸收率。
 
-![solar_organic_Absorption](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_Absorption_new.png)
+![solar_organic_Absorption](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_Absorption_release_3_6_0.png)
 
 将附件中工程的六角晶格光子晶体结构组禁用后重新仿真可以得到无光子晶体结构的有机太阳能电池光活性层的吸收情况，绘制出在有和没有光子晶体时光活性层的吸收曲线如下图：
 
-![solar_organic_Absorption_without_PC](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/solar_organic_Absorption_without_PC_new.png)
+![solar_organic_Absorption_without_PC](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/olar_organic_Absorption_without_PC_release_3_6_0.png)
 
 如上图所示，在有光子晶体时有机太阳能电池的吸收率较无光子晶体结构，在 670nm 左右略有增强。这种增强是由于光子晶体本身的光子带隙造成的，可由能带结构分析组来进一步探究其能带结构。
 

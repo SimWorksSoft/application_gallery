@@ -5,6 +5,7 @@ language: en-US
 businessId: nanohole-array
 keywords: Finite Difference Time Domain(FDTD),Nanohole array,Surface Plasmon Resonance(SPR)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/nanohole_array_structures_20240119145000A051.jpg
+updateDate: 2024-01-19 14:52:19
 ---
 
 # Preface

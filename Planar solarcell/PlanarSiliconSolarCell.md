@@ -5,6 +5,7 @@ language: zh-CN
 businessId: planar-silicon-solar-cell
 keywords: 时域有限差分(FDTD),太阳能电池,光子生成率
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PlanarSolarCells_structure_20231214145049A236.jpg
+updateDate: 2023-12-14 14:52:47
 ---
 
 # 前言

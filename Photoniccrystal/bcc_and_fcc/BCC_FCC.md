@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-bcc-lattice-and-fcc-lattice
 keywords: 能带结构,体心立方晶格（BCC）,面心立方晶格（FCC）,光子晶体,时域有限差分(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/BCC-FCC-online_20240108161207A005.jpg
+updateDate: 2024-01-08 16:20:14
 ---
 
 # 前言

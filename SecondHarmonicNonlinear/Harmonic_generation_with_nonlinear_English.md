@@ -5,6 +5,7 @@ language: en-US
 businessId: harmonic-generation-with-nonlinear-materials
 keywords: Finite Difference Time Domain(FDTD),Nonlinear optics,Second harmonic
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/nonlinear_chi2_structures_20231215095819A241.jpg
+updateDate: 2023-12-15 10:00:06
 ---
 
 # Preface
@@ -27,7 +28,7 @@ $$\chi^{(2)}E<<\chi^{(1)}$$
 
 The pulse shape of the light source is vital for the nonlinear simulation. In this example, a customized pulse signal is set in the `Time Domain`, as shown below. At the same time, increase the amplitude of the light source to obtain a stronger nonlinear effect.
 
-![nonlinear_chi2_plane_source_time_signal](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_plane_source_time_signal.png)
+![nonlinear_chi2_plane_source_time_signal](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_plane_source_time_signal_release_3_6_0.png)
 
 It is worth noting that the `Continuous Wave Normalization` feature needs to be turned off in the nonlinear simulation. When it is turned on, the received field will be normalized using the Fourier transform of the time pulse of the source to obtain the frequency domain response of the system. However, this process is only accurate for linear effects.
 
@@ -37,6 +38,6 @@ Under the default non-uniform mesh, the mesh size is automatically calculated ba
 
 At the accessory project, the spectrum transformed by Fourier transformation can be obtained in the time monitor (see the figure below). The results show that the received spectrum has resonance peaks not only at 200 THz inherent frequency of the source, but also at the subsequent frequencies, e.g., 400, 600 and 800 THz. It indicates that the second harmonic is generated when light interacts with the nonlinear material.
 
-![E_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_E_spectrum_log10_new.png)
+![E_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_E_spectrum_log10_release_3_6_0.png)
 
-![H_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_H_spectrum_log10_new.png)
+![H_spectrum](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/nonlinear_chi2_H_spectrum_log10_release_3_6_0.png)

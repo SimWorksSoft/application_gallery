@@ -5,6 +5,7 @@ language: zh-CN
 businessId: photonic-crystal-optical-switch-using-line-defects
 keywords: 时域有限差分(FDTD),光子晶体(PC),光开关,自准直(SC)，参数分析
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PC_defect_structure_20231214144749A235.jpg
+updateDate: 2023-12-14 14:49:09
 ---
 
 # 前言

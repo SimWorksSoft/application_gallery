@@ -5,6 +5,7 @@ language: zh-CN
 businessId: 2d-periodic-metallic-photonic-crystal-slabs
 keywords: 时域有限差分(FDTD),光子晶体(PC),热辐射
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Metallic_Photonic_Crystal_Slab_structure_20240117163328A046.jpg
+updateDate: 2024-01-17 16:37:14
 ---
 
 # 前言
@@ -27,11 +28,11 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Metalli
 
 通过结构顶部和底部的`Frequency-Domain Field and Power(FDFP)`监视器中存储的 T 数据，可以绘制出器件的反射率、透射率以及吸收率（即发射率），下图为光子晶体晶格常数 $a$ 分别为 $2\mu m$ 和 $3.23 \mu m$ 时，发射率随波长的分布。
 
-![Metallic_Photonic_Crystal_Slab_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Emission.png)
+![Metallic_Photonic_Crystal_Slab_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Emission_release_3_6_0.png)
 
 将发射率乘以黑体辐射率即可得到热辐射光谱，他们与黑体辐射光谱一起显示在下图中，与参考文献中的**Figure5(b)** 一致。本案例中热辐射计算的详细信息可以在附件工程中的`thermal_emission_power`分析组中找到，关于热辐射的相关信息见附录。
 
-![Metallic_Photonic_Crystal_Slab_Thermal_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Thermal_Emission.png)
+![Metallic_Photonic_Crystal_Slab_Thermal_Emission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Metallic_Photonic_Crystal_Slab_Thermal_Emission_release_3_6_0.png)
 
 # 附录
 

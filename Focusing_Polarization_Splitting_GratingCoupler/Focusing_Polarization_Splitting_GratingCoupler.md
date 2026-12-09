@@ -5,6 +5,7 @@ language: zh-CN
 businessId: focusing-polarization-splitting-grating-coupler
 keywords: 时域有限差分(FDTD),聚焦光栅耦合器,偏振分束器
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/polarization_slitting_grating_coupler_result_20240304132421A019.jpg
+updateDate: 2024-03-01 13:40:15
 ---
 
 # 前言
@@ -47,19 +48,19 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/polariz
 
 打开附件工程运行结束后，在`FDTD monitor`当中，在 1.5 $\mu m$ 波段下可以观察到光被均分到两个输出端口当中。
 
-![result](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_result.png)
+![result](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_result_release_3_6_0.png)
 
-此时运行脚本`focusing_grating_plot`即可得到如下结果，从图中可以看到到两个输出端口的透射率相同，且 T1+T2 达到 0.34 以上。
+此时运行脚本`focusing_grating_plot`即可得到如下结果，从图中可以看到到两个输出端口的透射率相同，且 T1+T2 达到 0.36 以上。
 
-![T1_T2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler__T.png)
+![T1_T2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T_release_3_6_0.png)
 
 # 参数分析
 
 运行参数扫描，在结果中可以观察到两个端口的透射率随光源线偏振角变化的趋势。随着线偏振角度从 45 度旋转到 135 度时，光也从一个输出端口转移到另一个输出端口。
 
-![T1_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T1_sweep.png)
+![T1_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T1_sweep_release_3_6_0.png)
 
-![T2_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T2_sweep.png)
+![T2_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T2_sweep_release_3_6_0.png)
 
 # 参考文献
 

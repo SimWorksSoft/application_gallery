@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-2d-triangular-lattice
 keywords: 能带结构,三角晶格,光子晶体,时域有限差分(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/triangular-2D-online_20240108155253A003.jpg
+updateDate: 2024-01-08 15:56:53
 ---
 
 # 前言

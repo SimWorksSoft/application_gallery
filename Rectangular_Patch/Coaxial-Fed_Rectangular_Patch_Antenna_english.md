@@ -5,6 +5,7 @@ language: en-US
 businessId: Coaxial-Fed-Rectangular-Patch-Antenna
 keywords: Finite Difference Time Domain(FDTD),Radio Frequency,Antenna
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_structure.png
+updateDate: 2024-07-25 13:09:38
 ---
 
 # Preface
@@ -30,20 +31,20 @@ The Directivity analysis group is used to set up the monitors and find the direc
 ## Reflection
 After opening the *rectangular_patch.mpps* and running the simulation, the *rectangular_patch.msf* script is used to generate the patch antenna’s performance and radiation properties. The reflection (return loss = 10log10|S11|) seen from port 1 (S11) in the coaxial waveguide is shown below. It can be seen that the resonant frequency of the simulated patch antenna is $9.97 GHz$, which is $0.3\%$ different from the theoretical resonant frequency of $10 GHz$.
 
-![loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_loss_vbeta3.5.2.png)
+![loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_loss_release_3_6_0.png)
 
-*rectangular_patch.msf* can also calculate the input impedance of the antenna, as it shown below. It can be seen that the input impedance of the antenna reaches $40 \Omega$ at the resonant frequency.
+*rectangular_patch.msf* can also calculate the input impedance of the antenna, as it shown below. It can be seen that the input impedance of the antenna reaches $41\ \Omega$ at the resonant frequency.
 
-![impedance](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_impedance_vbeta3.5.2.png)
+![impedance](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_impedance_release_3_6_0.png)
 
 ## Directivity
 The directivity analysis group is used to calculate the farfields at the resonant frequency. The *rectangular_patch.msf* script generates plots of the antenna’s directivity in the E-plane (X-Z cut) and H-plane (Y-Z cut) and compares them to theory[^1]. In the E-plane, the $D_{\theta}$ between theory and FDTD general match, the $D_{\theta}$ is well below -80 dB in the E-plane, matching the theory.
 
-![directivity_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_E_vbeta3.5.2.png)
+![directivity_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_E_release_3_6_0.png)
 
 In the H-plane, the simulation results are very close to the $D_{\phi}$ obtained from theory, as follows.
 
-![directivity_H](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_H.png)
+![directivity_H](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Rectangular_patch_directivity_H_release_3_6_0.png)
 
 The directivity of the E-plane as well as the H-plane can be plotted in polar coordinates as follows. The asymmetry of the E-plane is due to the asymmetry of the feed position along the ZX-plane.
 
@@ -58,7 +59,7 @@ Resonant Frequency: 9.97 GHz
 Input Power: 1.26 nW
 Accepted Power: 1.24 nW
 Radiated Power: 1.24 nW
-Radiation Efficiency from Input Power: 98.8 Percent
+Radiation Efficiency from Input Power: 98.7 Percent
 Radiation Efficiency from Accepted Power: 100 Percent
 Maximum Directivity: 7.88 dB
 Total Realized Gain: 7.83 dB

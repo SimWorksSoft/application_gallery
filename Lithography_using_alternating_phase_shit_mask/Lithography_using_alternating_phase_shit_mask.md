@@ -5,6 +5,7 @@ language: zh-CN
 businessId: lithography-using-alternating-phase-shift-mask
 keywords: 时域有限差分,FDTD,光刻,交替相移掩模
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_cover.png
+updateDate: 2024-12-10 11:41:01
 ---
 
 # 前言
@@ -32,22 +33,22 @@ FDTD仿真使用时域有限差分算法严格求解透过掩模后的近场电�
 
 仿真结束后，运行分析组的分析脚本，绘制出铬合金APSM上表面处近场电场的场强和相位，如下图。可以看出每个窗口透射出的光强度变化明显，且相邻窗口之间具有 $\pi$ 的相位差。
 
-![APSM_Objectfield_intensity](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_intensity.png)
+![APSM_Objectfield_intensity](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_intensity_release_3_6_0.png)
 
-![APSM_Objectfield_phase](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_phase.png)
+![APSM_Objectfield_phase](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_phase_release_3_6_0.png)
 
 ## 空间像
 
 分析组的分析脚本还会自动对近场数据进行后处理，计算出在投影系统的数值孔径为 $NA=0.85$ 的时候，晶圆上形成的空间像，如下图：
 
-![aerial_image_xpolarization](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_xpolarization.png)
+![aerial_image_xpolarization](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_xpolarization_release_3_6_0.png)
 
 为了使用FDTD严格计算在晶圆上的空间像，我们假设光源和照明光学采用科勒照明。使用科勒照明时，扩展光源上的点被假定为非相干辐射。光学系统的排列使得扩展光源上的任意点发出的光都以平面波的形式到达掩模，且每个点的入射角略有不同。因此对于圆形照明孔径，必须为每个正交偏振态执行一次仿真，并将结果按照强度相加。
 
 附件工程中包含了一个设置好的参数扫描，可以进行光源的偏振方向分别为 $X$ 轴方向和 $Y$ 轴方向的两次仿真。运行参数扫描后，使用附件中的*plot_incoherent.msf*脚本可以绘制出叠加后的空间像，如下图：
 
-![aerial_image](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image.png)
+![aerial_image](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_release_3_6_0.png)
 
 接下来，将分析组中的缩小因子 $M$ 设置为3后重新运行参数扫描和*plot_incoherent.msf*脚本。下图为绘制出的晶圆上的空间像。可以看到在缩小倍数 $M=3$ 时，图像依然非常清晰，且背景干净。
 
-![aerial_image_m3](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_M3.png)
+![aerial_image_m3](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_M3_release_3_6_0.png)

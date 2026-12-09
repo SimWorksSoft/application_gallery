@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-2d-square-lattice
 keywords: 能带结构,立方晶格,光子晶体,时域有限差分(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/square-2D-online_20240108154638A002.jpg
+updateDate: 2024-01-08 15:51:09
 ---
 
 # 前言

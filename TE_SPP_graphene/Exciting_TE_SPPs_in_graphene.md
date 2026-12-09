@@ -1,17 +1,18 @@
 ---
-title: 在石墨烯中激发表面等离子体
-description: 石墨烯的化学势可以通过施加电压或者化学掺杂等方式进行调节，这使其得在物质与光相互作用领域有着极大的应用范围，尤其是表面等离子体（surface plasmon polaritons, SPPs）。石墨烯材料通过激发表面等离子体的方式，将大大增强其与光相互作用的能力。
+title: 在石墨烯中激发表面等离激元
+description: 石墨烯的化学势可以通过施加电压或者化学掺杂等方式进行调节，这使其得在物质与光相互作用领域有着极大的应用范围，尤其是表面等离激元（surface plasmon polaritons, SPPs）。石墨烯材料通过激发表面等离激元的方式，将大大增强其与光相互作用的能力。
 language: zh-CN
 businessId: exciting-the-surface-plasmon-polaritons-in-graphene
-keywords: 时域有限差分(FDTD),石墨烯,光子晶体,等离子体
+keywords: 时域有限差分(FDTD),石墨烯,光子晶体,表面等离激元
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/surface_plasmon_in_graphene_structures_20240119152811A055.jpg
+updateDate: 2024-01-19 15:31:10
 ---
 
 # 前言
 
-石墨烯材料从发现至今，因其优异的电学、热学、力学性能，引起了科学研究者的广泛关注。石墨烯的化学势可以通过施加电压或者化学掺杂等方式进行调节，这使其得在物质与光相互作用领域有着极大的应用范围，尤其是表面等离子体（surface plasmon polaritons, SPPs）。表面等离子体是一种电磁表面波，其场的能量大部分集中在金属表面，而在垂直界面方向上呈指数衰减。石墨烯材料通过激发表面等离子体的方式，将大大增强其与光相互作用的能力。
+石墨烯材料从发现至今，因其优异的电学、热学、力学性能，引起了科学研究者的广泛关注。石墨烯的化学势可以通过施加电压或者化学掺杂等方式进行调节，这使其得在物质与光相互作用领域有着极大的应用范围，尤其是表面等离激元（surface plasmon polaritons, SPPs）。表面等离激元是一种电磁表面波，其场的能量大部分集中在金属表面，而在垂直界面方向上呈指数衰减。石墨烯材料通过激发表面等离激元的方式，将大大增强其与光相互作用的能力。
 
-本案例将根据文献[^1]当中的工作，来研究石墨烯在满足表面等离子体共振条件时，石墨烯与光相互作用增强的现象。
+本案例将根据文献[^1]当中的工作，来研究石墨烯在满足表面等离激元共振条件时，石墨烯与光相互作用增强的现象。
 
 # 仿真设置
 
@@ -27,13 +28,13 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/surface
 
 # 仿真结果
 
-打开附件工程并运行参数扫描，工程运行结束后再运行脚本文件`Exciting_TE_SPPs_in_graphene.msf`，参数扫描将对平面波入射角度进行扫描，扫描范围为 43 度到 51 度，其中透射率和反射率得到的结果如下所示，其中反射率趋势与参考文献当中的图二一致。可以看出入射平面波在符合表面等离子体共振波矢的角度时，石墨烯将产生表面等离子体共振，使得其对入射光的吸收得到极大的增强，此时几乎没有透射和反射。
+打开附件工程并运行参数扫描，工程运行结束后再运行脚本文件`Exciting_TE_SPPs_in_graphene.msf`，参数扫描将对平面波入射角度进行扫描，扫描范围为 43 度到 51 度，其中透射率和反射率得到的结果如下所示，其中反射率趋势与参考文献当中的图二一致。可以看出入射平面波在符合表面等离激元共振波矢的角度时，石墨烯将产生表面等离激元共振，使得其对入射光的吸收得到极大的增强，此时几乎没有透射和反射。
 
-![T_and_R](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_T_R_new.png)
+![T_and_R](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_T_R_release_3_6_0.png)
 
 该脚本还绘出了 z 方向上电场随入射角度变化的图像，如下图所示。结果表明，在 50.5 度时，电场在石墨烯层发生耦合，石墨烯所在的位置电场得到了增强。
 
-![E2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_E2_new.png)
+![E2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_E2_release_3_6_0.png)
 
 # 参考文献
 

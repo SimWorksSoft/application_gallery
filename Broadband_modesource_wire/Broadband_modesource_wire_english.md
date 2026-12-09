@@ -5,6 +5,7 @@ language: en-US
 businessId: mode-source-in-broadband
 keywords: Finite Difference Time Domain(FDTD),Broadband simulation,Multi-frequency mode
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_cover.png
+updateDate: 2024-08-14 09:20:35
 ---
 
 # Preface
@@ -21,20 +22,20 @@ In this case, we use Perfect Electric Conductor (PEC) to simulate a copper wire 
 ## Source
 In this case, the copper wire operates within a bandwidth of $0.9 THz$, and using the default mode source (single-frequency calculation) would result in significant errors due to mode mismatch at this broad frequency range. So we recommend enabling the `multi-frequency field` option for the mode source and setting the number of frequency points to 15. After solving, you can examine the distribution of mode field profiles as they vary with frequency, as shown in the following graph. Clearly, the mode field experiences substantial changes across frequencies in this simulation.
 
-![Modefield](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_ModeField.png)
+![Modefield](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_ModeField_release_3_6_0.png)
 
 # Simulation results
 Run the attached *Broadband_modesource_wire_multifreq.msf* script, which automatically sets up and runs a simulation project using the default mode source and a project using the multi-frequency mode source.
 
 The injected pulse, the pulse propagated to the right side of the copper wire, and the back-scattering pulse are plotted over time when using the default mode source as follows:
 
-![Ex_singlefreq](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_Ex_singlefreq_v4.3.1.png)
+![Ex_singlefreq](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_Ex_singlefreq_release_3_6_0.png)
 
 It can be clearly seen that the mode of the center frequency does not match the mode of the whole frequency band, resulting in a large amount of back-scattering light. The injected pulse and back-scattering pulse interfere with each other and the signal is very unclear.
 
 
 The following figure shows a plot of the injected pulse, the pulse propagated to the right side of the copper wire, and the back-scattering pulse when the multi-frequency field function is turned on.
 
-![Ex_multifreq](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_Ex_multifreq_v4.3.1.png)
+![Ex_multifreq](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Broadband_modesource_Ex_multifreq_release_3_6_0.png)
 
 As can be seen from the figure, the injected pulse is very clear, with almost no backward scattering generated. The chirp signal due to dispersion as the injected pulse propagates along the copper wire to the right side is also very clean.

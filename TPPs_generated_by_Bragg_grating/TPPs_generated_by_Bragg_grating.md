@@ -5,6 +5,7 @@ language: zh-CN
 businessId: tamm-plasmon-polaritons-generated-by-bragg-grating
 keywords: 时域有限差分(FDTD),布拉格光栅,塔姆等离激元
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/TPP_on_FDTD_T_with_defect_E_20240301135853A016.jpg
+updateDate: 2024-03-01 14:01:42
 ---
 
 # 前言

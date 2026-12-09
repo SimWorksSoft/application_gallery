@@ -5,6 +5,7 @@ language: zh-CN
 businessId: mie-scattering
 keywords: 时域有限差分(FDTD),米氏散射,远场投影
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/MieScattering_farfield3d_20240304132550A021.jpg
+updateDate: 2024-03-01 13:14:36
 ---
 
 # 前言
@@ -33,32 +34,20 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/MieScat
 
 ![MieScattering_analysisgroup](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_analysisgroup.png)
 
-## 仿真资源
-
-**注意：** 在 SimWorks Finite Difference Solutions v2.0.0 最新版本中，我们建议用户按照以下配置进行 TFSF 光源的仿真：
-
-- Cloud 资源：选择 CPU 或单 GPU 仿真资源；
-- Local 资源：选择 CPU 或单 GPU 仿真资源；
-- Remote 资源：设置单个 _mpi hosts_ ，选择该主机的 CPU 时设置其进程数为 1，或者选择该主机的单个 GPU 资源。
-
-具体设置页面请参阅[计算资源](https://www.simworks.net/zh-CN/knowledge-base/User-Manual_computing-resources)。
-
-我们将持续优化产品性能，并在后续版本中解决 TFSF 光源在多 GPU 或 MPI 计算中可能出现的计算异常问题。如需技术支持，欢迎随时与我们联系。
-
 # 仿真结果
 
 ## 近场结果
 
 从分析组的`FDFP`监视器中，可以得到粒子的散射场在封闭表面上的电场分布。这里封闭表面是立方体的六个面，再将各个表面的电场分布按照空间位置展开如下图所示。附件工程中使用了对称和反对称边界条件， $xn、yn$ 监视器不在仿真区域内，没有仿真结果，其电场分布可以分别从 $xp、yp$ 监视器中对称得到。从图中可以看到，光源沿着 $Z$ 轴正向传播并激发介质球后，封闭盒子表面的 $zp$ 监视器得到的散射光强最大。
 
-![MieScattering_Enearfield](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_Enearfield.png)
+![MieScattering_Enearfield](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_Enearfield_release_3_6_0.png)
 
 ## 远场结果
 
 仿真结束后，运行`Far field from a closed box`分析组的分析脚本，将`FDFP`监视器中得到的近场数据投影至远场。分析组缺省的远场投影位置为半径 $1m$ 的圆上，远场投影可以被修改到任意空间位置（只需满足远场条件）。下图为 $XY、YZ、XZ$ 面内半径 $1m$ 的圆上得到的远场分布图，可以看出在 $Z$ 轴正方向的散射最强，符合米氏散射中散射场主要集中在光源传播方向的特点。
 
-![MieScattering_farfield1d](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_farfield1d.png)
+![MieScattering_farfield1d](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_farfield1d_release_3_6_0.png)
 
 运行`Directivity`分析组的脚本可以绘制出介质球米氏散射的三维远场辐射图如下，可以直观地看出介质球的散射方向为 $Z$ 轴正向。
 
-![MieScattering_farfield1d](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_farfield3d_beta4.1.4.png)
+![MieScattering_farfield1d](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/MieScattering_farfield3d_release_3_6_0.png)

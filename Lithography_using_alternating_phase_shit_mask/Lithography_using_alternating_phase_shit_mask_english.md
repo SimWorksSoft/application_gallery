@@ -5,6 +5,7 @@ language: en-US
 businessId: lithography-using-alternating-phase-shift-mask
 keywords: Finite Difference Time Domain,FDTD,Lithography,Alternating Phase Shift Mask
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_cover.png
+updateDate: 2024-12-10 11:41:01
 ---
 
 # Preface
@@ -32,22 +33,22 @@ FDTD simulation strictly solves the near-field transmitted through the mask usin
 
 After simulation, run the analysis script from the analysis group to plot the field intensity and phase of the near field at the upper surface of the chrome APSM, as shown in the figure below. It can be seen that the light intensity transmitted through each window varies significantly, and there is a $\pi$ phase difference between adjacent windows.
 
-![APSM_Objectfield_intensity](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_intensity.png)
+![APSM_Objectfield_intensity](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_intensity_release_3_6_0.png)
 
-![APSM_Objectfield_phase](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_phase.png)
+![APSM_Objectfield_phase](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_phase_release_3_6_0.png)
 
 ## Aerial image
 
 The analysis script from the analysis group will also automatically post-process the near-field data to calculate the aerial image on the wafer when the numerical aperture (NA) of the projection system is $0.85$, as shown in the figure below.
 
-![aerial_image_xpolarization](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_xpolarization.png)
+![aerial_image_xpolarization](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_xpolarization_release_3_6_0.png)
 
 To strictly calculate the aerial image on the wafer using FDTD, we assume that the light source and illumination optics use Kohler illumination. With Kohler illumination, points on the extended light source are assumed to be incoherent radiation. The optical system is arranged so that any point on the extended light source reaches the mask as a plane wave, with each point having a slightly different angle of incidence. Therefore, for a circular illumination aperture, one simulation must be performed for each orthogonal polarization state, and the results are summed according to intensity.
 
 The attached project includes a pre-configured parameter sweep that can perform two simulations with light source polarization directions along the $X$ axis and $Y$ axis, respectively. After running the parameter sweep, the combined aerial image can be plotted using the attached *plot_incoherent.msf* script, as shown in the figure below.
 
-![aerial_image](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image.png)
+![aerial_image](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_release_3_6_0.png)
 
 Next, set the demagnification factor $M$ in the analysis group to 3, then rerun the parameter sweep and *plot_incoherent.msf* script. The following figure shows the aerial image on the wafer. It can be seen that with a demagnification factor $M=3$, the image remains very clear, and the background is clean.
 
-![aerial_image_m3](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_M3.png)
+![aerial_image_m3](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/APSM_Objectfield_aerial_image_M3_release_3_6_0.png)

@@ -5,6 +5,7 @@ language: en-US
 businessId: si-based-arrayed-waveguide-grating
 keywords: Finite Difference Time Domain(FDTD),Si-based Arrayed Waveguide Grating(AWG),Channel spacing,Free Spectral Range(FSR),Insertion loss
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Si_AWG_Eout_20240304131830A017.jpg
+updateDate: 2024-03-01 13:58:21
 ---
 
 # Preface
@@ -78,11 +79,11 @@ The electric field distribution of light with a wavelength of $1.5465\mu m$, obt
 
 The transmission rate of three output waveguides as a function of wavelength is shown in the figure below. This AWG exhibits a channel spacing of $8.1nm$ and a free spectral width of $64.5nm$, which aligns with the design specifications.
 
-![SI_AWG_T_backward](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_T_backward.png)
+![SI_AWG_T_backward](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_T_backward_new.png)
 
 The figure below illustrates the loss of the three output waveguides as a function of wavelength obtained from the `FDFP` monitors. Notably, the device exhibits an insertion loss of $0.954146 dB$ and crosstalk levels below $-10 dB$.
 
-![SI_AWG_loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_loss.png)
+![SI_AWG_loss](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SI_AWG_loss_new.png)
 
 # References
 

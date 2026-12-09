@@ -5,6 +5,7 @@ language: zh-CN
 businessId: photonic-crystal-bragg-fiber
 keywords: 有限本征模式(FDE),光子晶体,布拉格光纤,空芯光纤,解模
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PC_BraggFiber_structure_20231214142813A234.jpg
+updateDate: 2023-12-14 14:31:49
 ---
 
 # 前言

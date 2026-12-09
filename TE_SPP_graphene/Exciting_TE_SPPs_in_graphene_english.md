@@ -5,6 +5,7 @@ language: en-US
 businessId: exciting-the-surface-plasmon-polaritons-in-graphene
 keywords: Finite Difference Time Domain(FDTD),Graphene,Photonic crystal,Plasmonic
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/surface_plasmon_in_graphene_structures_20240119152811A055.jpg
+updateDate: 2024-01-19 15:31:10
 ---
 
 # Preface
@@ -29,11 +30,11 @@ At a wavelength of 1.31 $\mu m$, the substrate material $SiO_2$ used in this str
 
 Open the attached project and run parameter sweep. After the project is completed, run script file `Exciting_TE_SPPs_in_graphene.msf`. The incident angle of the plane wave is scanned within the range of 43° to 51° in the parameter sweep. The results obtained for the transmissivity and reflectivity are shown as below, wherein the reflectivity trend is consistent with Figure 2 in the reference. It can be observed that once the angle of the incident plane wave is aligned with the wavevector of surface plasmon resonance, graphene experiences surface plasmon resonance, resulting in a significant increase in absorption of incident light by graphene. At this specific angle, the transmission and reflection are almost negligible.
 
-![T_and_R](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_T_R_new.png)
+![T_and_R](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_T_R_release_3_6_0.png)
 
 The script also plots the variation of the electric field in the Z direction as a function of the incident angle, as shown in the figure below. The results indicate that at an angle of 50.5°, there is coupling between the electric field and the graphene layer, leading to an enhancement of the electric field intensity specifically where the graphene layer is present.
 
-![E2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_E2_new.png)
+![E2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/surface_plasmon_in_graphene_E2_release_3_6_0.png)
 
 # References
 

@@ -5,6 +5,7 @@ language: en-US
 businessId: reflective-color-filters
 keywords: Finite Difference Time Domain(FDTD),Asymmetric Fabry-Perot Cavities,Reflective color filter
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Reflective_Color_Filters_structures_mpps_20240119150238A053.jpg
+updateDate: 2024-01-19 15:06:22
 ---
 
 # Preface

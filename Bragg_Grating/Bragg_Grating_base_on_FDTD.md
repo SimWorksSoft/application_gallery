@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bragg-grating-based-on-fdtd
 keywords: 时域有限差分(FDTD),布拉格光栅,光波导,光子晶体
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/png/bragg_grating_cross_view_20231218111233A243.png
+updateDate: 2023-12-15 09:40:46
 ---
 
 # 前言
@@ -33,7 +34,7 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/png/bragg_g
   
   本案例中，衬底材料来自软件的内置材料库`SiO2(Glass) - Palik`, 波长范围在 $1.52\mu m$ ~ $1.56\mu m$，材料的拟合结果如下图所示，在该波段下 $SiO_2$ 的折射率实部和虚部分别为 $1.44415$ 和 $0$。
 
-  ![sio2_glass_palik_1.52_1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SiO2_glass_palik_1.52_1.56um.png)
+  ![sio2_glass_palik_1.52-1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SiO2_glass_palik_1.52_1.56um_release_3_6_0.png)
 
 - 光栅
   
@@ -43,19 +44,19 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/png/bragg_g
 
   本案例中， $\varepsilon = 7.98737$, $\varepsilon_p = 3.68799$, $\omega_p = 3.93282e+15$, $\gamma_p = 1e+8$，此时 $Si$ 材料的折射率实部和虚部如下图所示：
 
-  ![si_lorentz_1.52_1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Si_lorentz_1.52_1.56um.png)
+  ![si_lorentz_1.52_1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Si_lorentz_1.52_1.56um_release_3_6_0.png)
 
 # 仿真结果
 
 本案例中`bandstructure`可以计算布拉格光栅的光谱。运行结束后，该分析组会得到光栅在波矢 $k_x=\pi/\Lambda$ 时的光谱。打开附录工程文件，直接运行，在`bandstructure`结果中，即可得到刻痕深度为 $0.05\mu m$ 时，布拉格光栅的能带光谱，如下图所示
 
-![bragg_grating_frequencypick_time_1250](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_1250fs.png)
+![bragg_grating_frequencypick_time_1250](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_1250fs_release_3_6_0.png)
 
 值得注意的是，光谱中共振峰的宽度与计算时间密切相关。计算时间越长，谐振越强，其峰值越尖。对于侧壁刻痕较浅的光栅结构，需要增加计算时间以区分光谱当中不同的共振峰。本案例工程当中初始时间设置为 $1.25ps$。逐渐增加计算时间会使得共振峰的宽度减小，如下图所示，上图计算时间为 $2.5ps$，下图为 $3.75ps$。
 
-![bragg_grating_frequencypick_time_2500](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_2500fs.png)
+![bragg_grating_frequencypick_time_2500](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_2500fs_release_3_6_0.png)
 
-![bragg_grating_frequencypick_time_3750](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_3750fs.png)
+![bragg_grating_frequencypick_time_3750](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_3750fs_release_3_6_0.png)
 
 # 参数分析
 
@@ -69,7 +70,7 @@ $$\kappa=\pi n_g\Delta\lambda/\lambda_0^2$$
 
 设置 $\Delta w$ 从 $0.01\mu m$ 增长到 $0.05\mu m$ 进行扫描，可以观察到光栅刻痕的深度对光栅性能（耦合系数 $\kappa$ ）的影响。打开本案例附录工程，运行参数扫描后，将扫描结果当中的 $\kappa$绘制成散点图，即可得到光栅性能随光栅刻痕深度的变化趋势，如下图所示，与参考文献[^1]Figure7 十分接近。
 
-![bragg_grating_kappa_sweepdw](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_kappa_sweepdw_scatter_new.png)
+![bragg_grating_kappa_sweepdw](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_kappa_sweepdw_scatter_release_3_6_0.png)
 
 # 参考文献
 

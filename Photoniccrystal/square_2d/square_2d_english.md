@@ -5,6 +5,7 @@ language: en-US
 businessId: bandstructure-of-2d-square-lattice
 keywords: Bandstructure,Square lattice,Photonic Crystal(PC),Finite Difference Time Domain(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/square-2D-online_20240108154638A002.jpg
+updateDate: 2024-01-08 15:51:09
 ---
 
 # Preface

@@ -5,6 +5,7 @@ language: en-US
 businessId: thz-metamaterial
 keywords: Finite Difference Time Domain(FDTD),THz metamaterial,Surface current density
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Active_THz_Metamaterial_structure_20240117165143A048.jpg
+updateDate: 2024-01-17 16:54:21
 ---
 
 # Preface
@@ -30,21 +31,21 @@ The gold material is represented with the Drude model (which contains the plasma
 
 ## Reflectivity and transmissivity
 
-According to the T data obtained by the `Frequency-Domain Field and Power(FDFP)` monitors on the top and bottom of the device, the reflectivity (R) and transmissivity (T) of the structure are plotted as a function of frequency as follows. It can be seen that the resonance frequencies of the metamaterial device are approximately 0.66THz and 1.7THz, which are consistent with the results of the reference as shown in **Figure3a**.
+According to the T data obtained by the `Frequency-Domain Field and Power(FDFP)` monitors on the top and bottom of the device, the reflectivity (R) and transmissivity (T) of the structure are plotted as a function of frequency as follows. It can be seen that the resonance frequencies of the metamaterial device are approximately 0.69THz and 1.7THz, which are consistent with the results of the reference as shown in **Figure3a**.
 
-![Active_THz_Metamaterial_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_RT.png)
+![Active_THz_Metamaterial_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_RT_new.png)
 
 ## Electric field distribution and surface current density
 
-The attached script file can be used to plot the electric field distribution and surface current density distribution on the surface of the metamaterial device at a resonance frequency of 0.66THz. To plot the surface current density distribution, you need to click the `set` icon in the `Figure` window and configure it as shown in the figure below.
+The attached script file can be used to plot the electric field distribution and surface current density distribution on the surface of the metamaterial device at a resonance frequency of 0.69THz. To plot the surface current density distribution, you need to click the `set` icon in the `Figure` window and configure it as shown in the figure below.
 
 ![THzMaterial_figure_setting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/THzMaterial_figure_setting.png)
 
-The results are plotted in the figure below. At a resonance frequency of 0.66THz, the electric field is highly concentrated at the split gaps, and there is no significant surface current on the metal lines connecting the metasurface elements.
+The results are plotted in the figure below. At a resonance frequency of 0.69THz, the electric field is highly concentrated at the split gaps, and there is no significant surface current on the metal lines connecting the metasurface elements.
 
-![Active_THz_Metamaterial_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_E.png)
+![Active_THz_Metamaterial_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_E_new.png)
 
-![Active_THz_Metamaterial_K](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_K_new.png)
+![Active_THz_Metamaterial_K](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_K.png)
 
 # References
 

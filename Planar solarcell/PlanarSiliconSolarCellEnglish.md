@@ -5,6 +5,7 @@ language: en-US
 businessId: planar-silicon-solar-cell
 keywords: Finite Difference Time Domain(FDTD),Solar cell,Generation rate
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PlanarSolarCells_structure_20231214145049A236.jpg
+updateDate: 2023-12-14 14:52:47
 ---
 
 # Preface

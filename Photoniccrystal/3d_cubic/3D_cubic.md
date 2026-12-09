@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-3d-cubic-lattice
 keywords: 能带结构,立方晶格,光子晶体,时域有限差分(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/3D_cubic-online_20240108155920A004.jpg
+updateDate: 2024-01-08 16:04:30
 ---
 
 # 前言

@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bragg-microcavity
 keywords: 时域有限差分(FDTD),光波导,光学微腔,谐振器
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/waveguide_bragg_microcavity_structures_20240119153335A056.jpg
+updateDate: 2024-01-19 15:35:36
 ---
 
 # 前言

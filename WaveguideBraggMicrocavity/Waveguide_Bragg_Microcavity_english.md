@@ -5,6 +5,7 @@ language: en-US
 businessId: bragg-microcavity
 keywords: Finite Difference Time Domain(FDTD),Optical waveguide,Microcavity,Resonator
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/waveguide_bragg_microcavity_structures_20240119153335A056.jpg
+updateDate: 2024-01-19 15:35:36
 ---
 
 # Preface

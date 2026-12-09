@@ -5,6 +5,7 @@ language: en-US
 businessId: bragg-grating-based-on-fdtd
 keywords: Finite Difference Time Domain(FDTD),Bragg brating,Optical waveguide,Photonic crystal
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/png/bragg_grating_cross_view_20231218111233A243.png
+updateDate: 2023-12-15 09:40:46
 ---
 
 # Preface
@@ -33,7 +34,7 @@ In this example, the light source is set to be a mode light source. The fundamen
   
   The substrate material used in this example is `SiO2 (Glass) - Palik` from the software's built-in material library. The wavelength range of the light source is $1.52\mu m$ to $1.56\mu m$. As shown in the below figure, the refractive indices of SiO2 after the fitting are 1.44415 in the real part and 0 in the imaginary part in the wavelength range.
 
-  ![sio2_glass_palik_1.52-1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SiO2_glass_palik_1.52_1.56um.png)
+  ![sio2_glass_palik_1.52-1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/SiO2_glass_palik_1.52_1.56um_release_3_6_0.png)
 
 - grating
   
@@ -43,19 +44,19 @@ In this example, the light source is set to be a mode light source. The fundamen
 
   In this example, $\varepsilon = 7.98737$, $\varepsilon_p = 3.68799$, $\omega_p = 3.93282e+15$, $\gamma_p = 1e+8$, the figure below displays the real and imaginary parts of the refractive index of the Si material after this setting.
 
-  ![si_lorentz_1.52_1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Si_lorentz_1.52_1.56um.png)
+  ![si_lorentz_1.52_1.56um.png](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Si_lorentz_1.52_1.56um_release_3_6_0.png)
 
 # Simulation results
 
 In this example, the `bandstructure` analysis group calculates the spectrum of Bragg grating. After the run, this analysis group will get the spectrum of the grating at the wave vector $k_x=\pi/\Lambda$. Open the appendix script file and run it directly. In the band structure result, you can be able to obtain the energy band spectrum of the Bragg grating when the corrugation depth is 0.05$\mu$m, as shown below.
 
-![bragg_grating_frequencypick_time_1250](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_1250fs.png)
+![bragg_grating_frequencypick_time_1250](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_1250fs_release_3_6_0.png)
 
 It is worth noting that the width of the resonance peaks in the spectrum is closely related to the calculation time. As the calculation time increases, the resonance becomes stronger and its peak becomes sharper. For gratings with shallow sidewall corrugation, additional calculation time is required to distinguish different resonance peaks in the spectrum. The initial time is set to $1.25ps$ in this example. Gradually increasing the computation time reduces the width of the resonance peaks, as shown in the following figures, where the computation time is $2.5ps$ for the above figure and $3.75ps$ for the below figure.
 
-![bragg_grating_frequencypick_time_2500](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_2500fs.png)
+![bragg_grating_frequencypick_time_2500](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_2500fs_release_3_6_0.png)
 
-![bragg_grating_frequencypick_time_3750](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_3750fs.png)
+![bragg_grating_frequencypick_time_3750](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_lambdapeak_time_3750fs_release_3_6_0.png)
 
 # Parameter analyses
 
@@ -69,7 +70,7 @@ where $\kappa$ is the grating coupling coefficient, $\Delta\lambda$ is the bandw
 
 When scanning with $\Delta w$ ranging from $0.01\mu m$ to $0.05\mu m$, it is possible to observe the effect of grating depth on grating performance (the coupling coefficient $\kappa$). By opening the appendix project and running the parameter sweep, you can obtain the trend of grating performance with corrugation depth. The scatter plot of $\kappa$ is depicted below, which is similar to the one in reference [^1] Figure 7.
 
-![bragg_grating_kappa_sweepdw](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_kappa_sweepdw_scatter_new.png)
+![bragg_grating_kappa_sweepdw](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/bragg_grating_kappa_sweepdw_scatter_release_3_6_0.png)
 
 # References
 

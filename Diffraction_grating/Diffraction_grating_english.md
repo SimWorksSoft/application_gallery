@@ -5,6 +5,7 @@ language: en-US
 businessId: diffraction-grating
 keywords: Finite Difference Time Domain,FDTD,Diffraction optics,Grating
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Diffraction_grating_Structure.png
+updateDate: 2025-07-11 16:43:21
 ---
 
 # Preface

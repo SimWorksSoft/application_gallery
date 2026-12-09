@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-a-magneto-optical-waveguide
 keywords: 能带结构,磁光波导,光子晶体,时域有限差分(FDTD),周期性,对角各向异性,各向同性,各向异性
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/nr_waveguide3d_20240108162224A006.jpg
+updateDate: 2024-01-08 16:25:25
 ---
 
 # 前言
@@ -26,18 +27,6 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/nr_wave
 ## 模型构建
 
 仿真模型的组件等详细信息见附件工程文件 nr_waveguide3d.mpps。一般地，为了计算目标结构完整的能带结构，必须使用偶极子源阵列作为输入源，并设置目标频段，这些设置已经在能带结构相关案例中进行了详细介绍。（相关的能带结构仿真案例详细介绍见[2D 正方晶格能带结构](/localhost/case-detail/bandstructure-of-2d-square-lattice)。）但是对于本案例，我们目标是寻找波导材料对模式的影响，仅需要观测到由波导系统变化对能带结构的影响，所以我们在这里使用模式源来代替偶极子源阵列。模式源可以求解入射模式，这将更快速地获得最终结果。求解模式可以发现本案例中的波导支持 TM 和 TE 两种模式，由于这两种模式是正交的，所以我们构建两个模式源分别注入 TE 和 TM 两种模式，并在 1.5 μm 到 1.6 μm 的波长范围内求解并观测这两种模式。
-
-## 仿真资源
-
-**注意：** 鉴于本案例工程在 z 轴方向的网格划分数量未满足多 GPU 及 MPI 计算的基本要求，建议用户采用单 CPU 进程或单卡 GPU 计算资源进行仿真，以规避仿真结果异常。具体资源选择如下：
-
-- Cloud 资源：选择 CPU 或单 GPU 仿真资源；
-- Local 资源：选择 CPU 或单 GPU 仿真资源；
-- Remote 资源：设置单个 _mpi hosts_ ，选择该主机的 CPU 时设置其进程数为 1，或者选择该主机的单个 GPU 资源。
-
-具体设置页面请参阅[计算资源](https://www.simworks.net/zh-CN/knowledge-base/User-Manual_computing-resources)。
-
-如需进一步技术支持，欢迎随时与我们联系。
 
 # 仿真结果
 

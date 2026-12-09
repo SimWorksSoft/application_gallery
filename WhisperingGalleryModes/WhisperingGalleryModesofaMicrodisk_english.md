@@ -5,6 +5,7 @@ language: en-US
 businessId: whispering-gallery-modes-of-a-microdisk
 keywords: Finite Difference Time Domain(FDTD),Resonator,Whispering Gallery Modes(WGMs)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/WhisperGalleryMicrodisk_Structure_2_20240122092723A058.jpg
+updateDate: 2024-01-17 16:58:15
 ---
 
 # Preface

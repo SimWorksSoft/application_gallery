@@ -5,6 +5,7 @@ language: en-US
 businessId: bandstructure-of-woodpile-lattice
 keywords: Bandstructure,Woodpile lattice,Photonic Crystal(PC),Finite Difference Time Domain(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/woodpile_lattice_20240305092330A029.jpg
+updateDate: 2024-03-01 13:53:31
 ---
 
 # Preface

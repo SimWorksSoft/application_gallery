@@ -5,6 +5,7 @@ language: zh-CN
 businessId: bandstructure-of-woodpile-lattice
 keywords: 能带结构,木堆晶格,光子晶体,时域有限差分(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/woodpile_lattice_20240305092330A029.jpg
+updateDate: 2024-03-01 13:53:31
 ---
 
 # 前言

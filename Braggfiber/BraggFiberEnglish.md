@@ -5,6 +5,7 @@ language: en-US
 businessId: photonic-crystal-bragg-fiber
 keywords: Finite Difference Eigenmode(FDE),Photonic Crystal,Bragg fiber,Air-core fiber,Solve mode
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/PC_BraggFiber_structure_20231214142813A234.jpg
+updateDate: 2023-12-14 14:31:49
 ---
 
 # Preface

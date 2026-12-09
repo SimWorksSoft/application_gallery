@@ -5,6 +5,7 @@ language: en-US
 businessId: negative-index-metamaterial-using-wire-pairs
 keywords: Finite Difference Time Domain(FDTD),Negative index metamaterial,Plasmonic
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Negative_index_metamaterial_structure_20240119145619A052.jpg
+updateDate: 2024-01-19 15:00:05
 ---
 
 # Preface
@@ -25,9 +26,9 @@ Since a symmetric periodic structure is used, a combination of symmetric/anti-sy
 
 By running the attached script `negative_index_wire_pair.msf` after the simulation process is completed, the transmission and reflection properties of the structure are obtained. These simulation results closely resemble those reported in the reference [^1].
 
-![transmission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Negative_index_transmission.png)
+![transmission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Negative_index_transmission_release_3_6_0.png)
 
-![reflection](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Negative_index_reflection.png)
+![reflection](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Negative_index_reflection_release_3_6_0.png)
 
 # References
 

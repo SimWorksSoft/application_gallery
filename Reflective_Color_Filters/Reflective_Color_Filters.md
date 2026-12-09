@@ -5,6 +5,7 @@ language: zh-CN
 businessId: reflective-color-filters
 keywords: 时域有限差分(FDTD),非对称法布里-珀罗腔,反射型滤色器
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Reflective_Color_Filters_structures_mpps_20240119150238A053.jpg
+updateDate: 2024-01-19 15:06:22
 ---
 
 # 前言

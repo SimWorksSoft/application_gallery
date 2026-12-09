@@ -5,6 +5,7 @@ language: zh-CN
 businessId: wire-grid-polarizer
 keywords: 时域有限差分(FDTD),金属光栅,线栅偏振器,偏振消光比
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Wire_grid_polarizer_structure_20240119153701A057.jpg
+updateDate: 2024-01-19 15:40:05
 ---
 
 # 前言
@@ -23,7 +24,7 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Wire_gr
 
 光栅材料来自内置材料库`Al (Aluminium) - Palik`，需要拟合，拟合波段为 $0.45um-0.65um$，拟合结果如下图所示。
 
-![Al_fit](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_material_Al_fit.png)
+![Al_fit](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_material_Al_fit_new.png)
 
 # 仿真结果
 
@@ -33,7 +34,7 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Wire_gr
 
 打开附件工程，运行 sweep 中的`T_TEM`扫描。扫描完成之后，运行 TEM_RT_sweep.msf 文件，绘制 TE 和 TM 偏振的反射、透射率图。
 
-![TEM_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_TEM_RT_new.png)
+![TEM_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_TEM_RT.png)
 
 当光源以 TE 波入射时，超过 75 % 的入射光被透射；相反地，光以 TM 波入射时，几乎不存在透射， 90 % 的左右光被反射。以上表明了，WGP 对入射光具有偏振选择性。
 
@@ -41,9 +42,9 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Wire_gr
 
 打开附件工程，运行 sweep 中的`grating_pitch_sweep`，然后运行 `grating_pitch_sweep.msf`，将 y 轴的尺度换成对数尺度，即可以得到下图。
 
-![sweep_PER](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_sweep_PER_new.png)
+![sweep_PER](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Wire_grid_polarizer_sweep_PER.png)
 
-提取了 WGP 分别在波长 $450nm$， $550nm$ 和 $650nm$ 下，PER 与光栅间距的关系图，其结果与**参考文献 Figure 2**[^1]一致。在 $450nm$ 波长下，使用 $100nm$ 间距的 WGP 可以实现高达 $40000$ 的 PER。
+提取了 WGP 分别在波长 $450nm$， $550nm$ 和 $650nm$ 下，PER 与光栅间距的关系图，其结果与**参考文献 Figure 2**[^1]一致。在 $450nm$ 波长下，使用 $100nm$ 间距的 WGP 可以实现大于 $40000$ 的 PER。
 
 # 附录
 

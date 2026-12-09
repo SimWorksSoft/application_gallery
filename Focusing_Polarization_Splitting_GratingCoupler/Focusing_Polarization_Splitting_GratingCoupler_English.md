@@ -5,6 +5,7 @@ language: en-US
 businessId: focusing-polarization-splitting-grating-coupler
 keywords: Finite Difference Time Domain(FDTD),Focusing grating coupler,Polarization beam splitter
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/polarization_slitting_grating_coupler_result_20240304132421A019.jpg
+updateDate: 2024-03-01 13:40:15
 ---
 
 # Preface
@@ -48,19 +49,19 @@ In this case, Gaussian source is used to simulate the fundamental mode in optica
 
 After opening and running the attached project, it can be observed that the light is equally divided into two output ports at the 1.5$\mu m$.
 
-![result](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_result.png)
+![result](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_result_release_3_6_0.png)
 
-The following results can be obtained by running the script `focusing_grading_plot`. In the graph, the transmittance of both output ports is equal, and the total of T1 and T2 exceeds 0.34.
+The following results can be obtained by running the script `focusing_grading_plot`. In the graph, the transmittance of both output ports is equal, and the total of T1 and T2 exceeds 0.36.
 
-![T1_T2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler__T.png)
+![T1_T2](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T_release_3_6_0.png)
 
 # Parameter analyses
 
 By running parameters sweep, we can observe the relation between the transmittance of the two ports and the polarization angle of the source. As the polarization angle shifts from 45 degrees to 135 degrees, the light switches from one output port (e.g.,T2) to the other (e.g.,T1).
 
-![T1_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T1_sweep.png)
+![T1_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T1_sweep_release_3_6_0.png)
 
-![T2_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T2_sweep.png)
+![T2_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/polarization_slitting_grating_coupler_T2_sweep_release_3_6_0.png)
 
 # References
 

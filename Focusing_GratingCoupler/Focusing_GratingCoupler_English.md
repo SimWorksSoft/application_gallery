@@ -5,6 +5,7 @@ language: en-US
 businessId: focusing-grating-coupler
 keywords: Finite Difference Time Domain(FDTD),Focusing grating coupler,Parameter analyses
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/focusingGratingCoupler_E146_20240304132515A020.jpg
+updateDate: 2024-03-01 13:34:06
 ---
 
 # Preface
@@ -37,17 +38,17 @@ The incident light received by the focusing grating is typically emitted from a 
 
 The electric field distribution at a wavelength of $1.46\mu m$ obtained in the `FDFP` monitor placed inside the focusing grating coupler is shown in the figure below. Clearly, the free-space light from the Gaussian source is coupled by the grating into the silicon wire waveguide on the right.
 
-![focusingGratingCoupler_E146](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_Efield.png)
+![focusingGratingCoupler_E146](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_Efield_release_3_6_2.png)
 
-The figure displays the transmittance distribution with wavelength obtained from the 'FDFP' monitor in the silicon wire waveguide when the Gaussian light source is $23 \mu m$ away from the silicon wire waveguide. It is evident that the focusing grating coupler achieves a maximum transmittance of $52\%$ at a wavelength of $1.56 \mu m$.
+The figure displays the transmittance distribution with wavelength obtained from the 'FDFP' monitor in the silicon wire waveguide when the Gaussian light source is $23 \mu m$ away from the silicon wire waveguide. It is evident that the focusing grating coupler achieves a maximum transmittance of $49\%$ at a wavelength of $1.556 \mu m$.
 
-![focusingGratingCoupler_T](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_T.png)
+![focusingGratingCoupler_T](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_T_release_3_6_2.png)
 
 # Parameter analyses
 
-The project includes a parameterized sweep that scans the Gaussian source from $23\mu m$ to $25\mu m$ away from the silicon wire waveguide in the optical propagation direction. After the sweep, you can obtain the distribution of transmittance T varying with the position of the light source. The figure shows that the maximum transmittance of the focusing grating coupler is achieved at a wavelength of $1.556\mu m$ when the light source is $24.33\mu m$ away from the silicon wire waveguide, with a T value of $51.97\%$ .
+The project includes a parameterized sweep that scans the Gaussian source from $23\mu m$ to $25\mu m$ away from the silicon wire waveguide in the optical propagation direction. After the sweep, you can obtain the distribution of transmittance T varying with the position of the light source. The figure shows that the maximum transmittance of the focusing grating coupler is achieved at a wavelength of $1.556\mu m$ when the light source is $24.33\mu m$ away from the silicon wire waveguide, with a T value of $52.48\%$ .
 
-![focusingGratingCoupler_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_sweep.png)
+![focusingGratingCoupler_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_sweep_release_3_6_2.png)
 
 # References
 

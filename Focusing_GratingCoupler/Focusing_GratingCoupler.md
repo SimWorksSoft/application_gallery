@@ -1,10 +1,11 @@
 ---
-title: 聚焦光栅
+title: 聚焦光栅耦合器
 description: 硅光集成的一个重要问题是集成波导器件与光纤或自由空间光学器件之间的接口问题，光栅耦合器凭借其易制作、灵活度高、对准容差大等优点，成为解决芯片与光纤之间耦合难题的最主要的解决方案。本案例建模仿真了一个聚焦光栅，并研究了它的耦合损耗。
 language: zh-CN
 businessId: focusing-grating-coupler
 keywords: 时域有限差分(FDTD),聚焦光栅耦合器，参数分析
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/focusingGratingCoupler_E146_20240304132515A020.jpg
+updateDate: 2024-03-01 13:34:06
 ---
 
 # 前言
@@ -37,17 +38,17 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/focusin
 
 下图显示了放置在聚焦光栅耦合器中的`FDFP`监视器中得到的波长为 $1.46\mu m$ 时的电场分布图，可以看到高斯光源的光入射到光栅区域后，被光栅耦合到右侧的硅线波导中。
 
-![focusingGratingCoupler_E146](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_Efield.png)
+![focusingGratingCoupler_E146](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_Efield_release_3_6_2.png)
 
-下图为高斯光源距离硅线波导 $d=23\mu m$ 处时，硅线波导中的`FDFP`监视器得到的透射率随波长的分布图，从图中可以看出，该聚焦光栅耦合器在波长为 $1.56\mu m$ 处能够达到最大的透射率，为 $52\%$。
+下图为高斯光源距离硅线波导 $d=23\mu m$ 处时，硅线波导中的`FDFP`监视器得到的透射率随波长的分布图，从图中可以看出，该聚焦光栅耦合器在波长为 $1.556\mu m$ 处能够达到最大的透射率，为 $49\%$。
 
-![focusingGratingCoupler_T](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_T.png)
+![focusingGratingCoupler_T](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_T_release_3_6_2.png)
 
 # 参数分析
 
-附件中的工程包含一个设置好的参数化扫描，可以对光源距离硅线波导从 $23\mu m$ 到 $25\mu m$ 之间的范围进行扫描。扫描结束后可以得到透射率 T 随光源位置变化的分布图，如下图。从图中可以看出，当光源距离硅线波导 $24.33\mu m$ 时，该聚焦光栅耦合器可以在波长为 $1.556\mu m$ 处达到最大的透射率，为 $51.97\%$。
+附件中的工程包含一个设置好的参数化扫描，可以对光源距离硅线波导从 $23\mu m$ 到 $25\mu m$ 之间的范围进行扫描。扫描结束后可以得到透射率 T 随光源位置变化的分布图，如下图。从图中可以看出，当光源距离硅线波导 $24.33\mu m$ 时，该聚焦光栅耦合器可以在波长为 $1.556\mu m$ 处达到最大的透射率，为 $52.48\%$。
 
-![focusingGratingCoupler_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_sweep.png)
+![focusingGratingCoupler_sweep](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/focusingGratingCoupler_sweep_release_3_6_2.png)
 
 # 参考文献
 

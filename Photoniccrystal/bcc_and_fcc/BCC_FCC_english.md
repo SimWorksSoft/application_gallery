@@ -5,6 +5,7 @@ language: en-US
 businessId: bandstructure-of-bcc-lattice-and-fcc-lattice
 keywords: Body-Center Cubic(BCC) Lattice,Face-Center Cubic(FCC) Lattice,Bandstructure,Photonic Crystal(PC),Finite Difference Time Domain(FDTD)
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/BCC-FCC-online_20240108161207A005.jpg
+updateDate: 2024-01-08 16:20:14
 ---
 
 # Preface

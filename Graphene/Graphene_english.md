@@ -1,15 +1,16 @@
 ---
 title: Tunable Terahertz Metamaterials Based on Graphene
-description: Graphene is a single-layer carbon material that is only one atom thick. It can be used in nanoscale plasma systems due to its unique physical properties. Light can be manipulated and controlled by adjusting the electrostatic doping or Fermi level to excite plasmon waves in single-layer graphene. According to the research by Chu et al., slight variations in the number of graphene layers and Fermi level can lead to significant changes in the resonant wavelength and modulation intensity. This case aims to simulate this tuning process in 3D FDTD.
+description: Graphene is a single-layer carbon material that is only one atom thick. It can be used in nanoscale plasmon systems due to its unique physical properties. Light can be manipulated and controlled by adjusting the electrostatic doping or Fermi level to excite plasmon waves in single-layer graphene. According to the research by Chu et al., slight variations in the number of graphene layers and Fermi level can lead to significant changes in the resonant wavelength and modulation intensity. This case aims to simulate this tuning process in 3D FDTD.
 language: en-US
 businessId: tunable-terahertz-metamaterials-based-on-graphene
 keywords: Finite Difference Time Domain(FDTD),Graphene,Metamaterial,Plasmonic
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/graphene_structure_20240119144030A050.jpg
+updateDate: 2024-01-19 14:47:29
 ---
 
 # Preface
 
-Graphene is a single-layer carbon material that is only one atom thick. It can be used in nanoscale plasma systems due to its unique physical properties. Light can be manipulated and controlled by adjusting the electrostatic doping or Fermi level to excite plasmon waves in single-layer graphene.
+Graphene is a single-layer carbon material that is only one atom thick. It can be used in nanoscale plasmon systems due to its unique physical properties. Light can be manipulated and controlled by adjusting the electrostatic doping or Fermi level to excite plasmon waves in single-layer graphene.
 Chu [^1] et al. studied a type of tunable terahertz metamaterial based on single-layer and multilayer doped graphene. They found that even slight variations in the number of graphene layers and Fermi level may lead to significant changes in the resonant wavelength and modulation intensity. This case aims to simulate this tuning process in 3D FDTD.
 
 ![graphene_structure](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_structure.png)
@@ -44,7 +45,7 @@ In this case, the graphene simulation is performed by setting the chemical poten
 
 Open the attached project and run the `Graphene_metamaterial.msf` script to obtain the transmittance corresponding to different graphene Fermi energy levels and numbers of layers (as shown in the figure below). The results closely match those presented in Figure 3(a) of Reference [^1]. The simulation results suggest that increasing the Fermi level of graphene leads to a blue shift in the resonant wavelength, and a higher number of graphene layers also results in an increased modulation intensity.
 
-![transmission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_transmission_new.png)
+![transmission](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_transmission.png)
 
 # Appendixes
 
@@ -55,9 +56,9 @@ $$\sigma \approx \frac{-ie^2E_F}{\pi \hbar^2(\omega + i\tau^{-1})}$$
 $\omega$ is the angular frequency, $\tau$ is the electron relaxation time, and $E_F$ is the Fermi level.
 For the material used in this model, the contribution of interband electronic transitions to the conductivity is omitted. By running the script `Graphene_conductive.msf` upon the completion of the nested parameter sweeps mentioned above, the real and imaginary parts of the graphene surface conductivity are obtained based on the Drude model and the full surface conductivity model, respectively. The graphene materials used in these two models exhibit certain differences in the surface conductivity.
 
-![sigma_real](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_sigma_difference_real_1.png)
+![sigma_real](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_sigma_difference_real.png)
 
-![sigma_imag](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_sigma_difference_imag_1.png)
+![sigma_imag](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/graphene_sigma_difference_imag.png)
 
 # References
 

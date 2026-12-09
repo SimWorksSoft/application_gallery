@@ -5,6 +5,7 @@ language: zh-CN
 businessId: mmi-coupler
 keywords: 时域有限差分(FDTD),多模干涉耦合器,光波导
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/MMI_FDTD_port_mode_source_TE0_20231218111526A244.jpg
+updateDate: 2023-12-15 09:45:42
 ---
 
 # 前言

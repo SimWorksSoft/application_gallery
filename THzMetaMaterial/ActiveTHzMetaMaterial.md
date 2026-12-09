@@ -5,6 +5,7 @@ language: zh-CN
 businessId: thz-metamaterial
 keywords: 时域有限差分(FDTD),太赫兹超材料,表面电流密度
 coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Active_THz_Metamaterial_structure_20240117165143A048.jpg
+updateDate: 2024-01-17 16:54:21
 ---
 
 # 前言
@@ -30,21 +31,21 @@ coverImg: https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/jpg/Active_
 
 ## 反射率与透射率
 
-根据器件顶部与底部的`Frequency-Domain Field and Power(FDFP)`频域场功率监视器得到的 T 数据，绘制出该结构的反射率（R）和透射率（T）随频率的函数图如下，可以看到该超材料器件的共振频率约为 0.66THz 和 1.7THz，与参考文献**Figure3a**的结果吻合。
+根据器件顶部与底部的`Frequency-Domain Field and Power(FDFP)`频域场功率监视器得到的 T 数据，绘制出该结构的反射率（R）和透射率（T）随频率的函数图如下，可以看到该超材料器件的共振频率约为 0.69THz 和 1.7THz，与参考文献**Figure3a**的结果吻合。
 
-![Active_THz_Metamaterial_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_RT.png)
+![Active_THz_Metamaterial_RT](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_RT_new.png)
 
 ## 电场分布及表面电流密度
 
-使用附件中的脚本文件可以绘制出在共振频率为 0.66THz 时，超材料器件表面的电场分布以及表面电流密度分布图。其中表面电流密度分布图需要点击`Figure`窗口中的`set`图标，并按照下图设置。
+使用附件中的脚本文件可以绘制出在共振频率为 0.69THz 时，超材料器件表面的电场分布以及表面电流密度分布图。其中表面电流密度分布图需要点击`Figure`窗口中的`set`图标，并按照下图设置。
 
 ![THzMaterial_figure_setting](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/THzMaterial_figure_setting.png)
 
-绘制出的结果如下图，可以看出在谐振频率 0.66THz 下，电场高度集中于分裂间隙处，超表面单元之间连接的金属线上没有明显的表面电流。
+绘制出的结果如下图，可以看出在谐振频率 0.69THz 下，电场高度集中于分裂间隙处，超表面单元之间连接的金属线上没有明显的表面电流。
 
-![Active_THz_Metamaterial_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_E.png)
+![Active_THz_Metamaterial_E](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_E_new.png)
 
-![Active_THz_Metamaterial_K](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_K_new.png)
+![Active_THz_Metamaterial_K](https://simworksofficial-files.oss-cn-beijing.aliyuncs.com/mdfile/resources/img/Active_THz_Metamaterial_K.png)
 
 # 参考文献
 
