@@ -67,7 +67,7 @@ Adjacent channel isolation is defined as the ratio of the target channel peak po
 
 $$I_{\text{adj}} = 10 \log_{10} \left( \frac{P_{\text{signal}}}{P_{\text{adjacent}}} \right)$$
 
-where $ P_{\text{signal}}$ is the main signal peak power measured at the target channel's own drop port, and $P_{\text{adjacent}}$ is the leakage power of the adjacent channel measured at the target drop port.
+where $P_{\text{signal}}$ is the main signal peak power measured at the target channel's own drop port, and $P_{\text{adjacent}}$ is the leakage power of the adjacent channel measured at the target drop port.
 
 SimWorks Interconnect calculation results:
 

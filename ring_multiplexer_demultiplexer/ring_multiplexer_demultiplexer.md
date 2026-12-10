@@ -67,7 +67,7 @@ SimWorks Interconnect 计算结果：
 
 $$I_{\text{adj}} = 10 \log_{10} \left( \frac{P_{\text{signal}}}{P_{\text{adjacent}}} \right)$$
 
-其中，$ P_{\text{signal}}$为目标信道在自身下载端口处测得的主信号峰值功率，$P_{\text{adjacent}}$为相邻信道在目标下载端口处测得的泄露功率。
+其中，$P_{\text{signal}}$为目标信道在自身下载端口处测得的主信号峰值功率，$P_{\text{adjacent}}$为相邻信道在目标下载端口处测得的泄露功率。
 
 SimWorks Interconnect 计算结果：
 
